@@ -1,0 +1,7 @@
+{
+    "Test Case 1: React Application Tests - Should load initial data in the table": "TEST_STATUS_FAILURE",
+    "Test Case 2: React Application Tests - Pagination Functionality - Should have pagination controls visible": "TEST_STATUS_SUCCESS",
+    "Test Case 3: React Application Tests - Pagination Functionality - Should navigate to the next page": "TEST_STATUS_SUCCESS",
+    "Test Case 4: React Application Tests - Pagination Functionality - Should navigate to the previous page after moving to the next page": "TEST_STATUS_SUCCESS",
+    "Test Case 5: React Application Tests - API Data Fetching and Error Handling - Should display an alert message on failed data fetch": "TEST_STATUS_SUCCESS"
+}

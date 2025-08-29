@@ -6,6 +6,7 @@ describe('React Application Tests', () => {
     
     it('Should load initial data in the table', () => {
       cy.get('table').should('exist');
+
       cy.get('table tbody tr').should('have.length', 10); // Ensure at least one row is loaded
     });
 
