@@ -1,4 +1,3 @@
-import logo from "./logo.svg";
 import "./App.css";
 import { useState, useEffect } from "react";
 
@@ -26,9 +25,12 @@ function App() {
     if (page === Math.ceil(details.length / 10)) return;
     setPage((page) => page + 1);
   };
+
   useEffect(() => {
     fetchData();
   }, []);
+
+
   return (
     <div>
       <div className="App">
@@ -82,3 +84,4 @@ function App() {
 }
 
 export default App;
+
